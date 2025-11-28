@@ -8,3 +8,4 @@ __pycache__/
 *.so
 *.dylibnode_modules/
 backend/venv/
+*.pyc
