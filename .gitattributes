@@ -1,0 +1,2 @@
+backend/venv/lib/python3.11/site-packages/mediapipe/python/_framework_bindings.cpython-311-darwin.so filter=lfs diff=lfs merge=lfs -text
+backend/venv/lib/python3.11/site-packages/jaxlib/libjax_common.dylib filter=lfs diff=lfs merge=lfs -text

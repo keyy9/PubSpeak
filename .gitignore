@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.vite/
+.env
+venv/
+__pycache__/
+*.so
+*.dylibnode_modules/
+backend/venv/
